@@ -1,0 +1,25 @@
+# --- Build Directories ---
+build/
+bin/
+out/
+
+# --- IDE specific files ---
+.vscode/
+.vs/
+*.sln
+*.vcxproj
+*.user
+*.filters
+
+# --- Compiled Files ---
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.lib
+*.dll
+
+# --- Operating System files ---
+.DS_Store
+Thumbs.db
